@@ -1,0 +1,19 @@
+{
+  "name": "paper-helper",
+  "version": "0.1.2",
+  "description": "支持逐段翻译和讲解学术论文，也可通读论文并总结研究问题、方法、结果和结论。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "论文帮手",
+    "shortDescription": "逐段翻译论文，快速读懂全文",
+    "longDescription": "粘贴一段论文，获取中文翻译和难点解释。上传论文 PDF 或发送论文链接，了解它主要在讲什么、解决了什么问题、用了什么方法、结果如何，以及作者的结论。",
+    "brandColor": "#197377",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "我会粘贴一段论文，请翻译成中文并解释难点。",
+      "我会上传论文 PDF，请通读并总结研究问题、方法、结果和结论。",
+      "我会发送论文链接，请通读正文并总结研究问题、方法、结果和结论。"
+    ]
+  }
+}
